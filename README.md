@@ -19,7 +19,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C3B1E1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ragan-price/)
 [![Gmail](https://img.shields.io/badge/Gmail-F7A8B8?style=for-the-badge&logo=gmail&logoColor=black)](mailto:pricr23@wfu.edu)
-[![Resume](https://img.shields.io/badge/Resume-C3B1E1?style=for-the-badge&logo=googledocs&logoColor=black)](https://raw.githubusercontent.com/raganprice/raganprice/main/Ragan_Price_Resume)
+[![Resume](https://img.shields.io/badge/Resume-C3B1E1?style=for-the-badge&logo=googledocs&logoColor=black)](https://github.com/raganprice/raganprice/blob/main/Ragan_Price_Resume.pdf)
 
 
 
